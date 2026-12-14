@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: warehouse-frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: warehouse-frontend
+  template:
+    metadata:
+      labels:
+        app: warehouse-frontend
+    spec:
+      imagePullSecrets:
+        - name: dockerhub-secret
+      containers:
+        - name: frontend
+          image: fabiansavio22/warehouse-container-frontend
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
