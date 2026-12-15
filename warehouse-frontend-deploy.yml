@@ -12,11 +12,11 @@ spec:
       labels:
         app: warehouse-frontend
     spec:
-      imagePullSecrets:
-        - name: dockerhub-secret
+      # imagePullSecrets:
+      #   - name: dockerhub-secret
       containers:
         - name: frontend
-          image: fabiansavio22/warehouse-container-frontend
+          image: fabiansavio22/warehouse-container-manager:frontend
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
