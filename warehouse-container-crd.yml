@@ -6,9 +6,9 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/TermDoer/WarehouseContainerManager.git
+    repoURL: https://github.com/TermDoer/WarehouseContainerManagerConfig.git
     targetRevision: HEAD
-    path: manifests
+    path: .
   destination:
     server: https://kubernetes.default.svc
     namespace: warehouse-ns
