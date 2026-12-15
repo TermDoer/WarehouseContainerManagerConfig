@@ -6,7 +6,7 @@ metadata:
 spec:
   type: ClusterIP
   selector:
-    app: warehouse
+    app: warehouse-frontend
   ports:
     - name: http
       port: 80
